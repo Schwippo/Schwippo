@@ -1,6 +1,6 @@
 ## Hi, I'm Lena 👋
 
-I'm an dual CS student who enojoys building projects for fun and self-improvement.
+I'm a dual CS student who enojoys building projects for fun and self-improvement.
 I use this place to explore ideas, sharpen my skills and building my developer identity.
 
 ### 🔸 Focus
