@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hi, I'm Lena 👋
 
-<!--
-**Schwippo/Schwippo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an dual CS student who enojoys building projects for fun and self-improvement.
+I use this place to explore ideas, sharpen my skills and building my developer identity.
 
-Here are some ideas to get you started:
+# 🟧 Focus
+- Building small and meaningful projects
+- Improving in C++, Java and others
+- Growing as a software engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 🟧 What you'll find
+Projects that reflect my curiosity, experiments and what I'm currently learning.
+
+# 🟦 Connect
+My GitHub is my journey, you're welcome to follow along! :)
